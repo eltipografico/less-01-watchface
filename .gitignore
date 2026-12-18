@@ -1,0 +1,14 @@
+.DS_Store
+.AppleDouble
+__MACOSX/
+.venv/
+node_modules/
+__pycache__/
+*.py[cod]
+build/
+dist/
+inspection.json
+.env
+.env.*
+*.pem
+*.key

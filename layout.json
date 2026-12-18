@@ -1,0 +1,300 @@
+{
+  "canvas": {
+    "width": 336,
+    "height": 480
+  },
+  "assets": {
+    "digitSets": {
+      "digits": {
+        "digits": [
+          "assets/digits/0.png",
+          "assets/digits/1.png",
+          "assets/digits/2.png",
+          "assets/digits/3.png",
+          "assets/digits/4.png",
+          "assets/digits/5.png",
+          "assets/digits/6.png",
+          "assets/digits/7.png",
+          "assets/digits/8.png",
+          "assets/digits/9.png"
+        ],
+        "minus": "assets/digits/minus.png"
+      },
+      "date_digits": {
+        "digits": [
+          "assets/date_digits/0.png",
+          "assets/date_digits/1.png",
+          "assets/date_digits/2.png",
+          "assets/date_digits/3.png",
+          "assets/date_digits/4.png",
+          "assets/date_digits/5.png",
+          "assets/date_digits/6.png",
+          "assets/date_digits/7.png",
+          "assets/date_digits/8.png",
+          "assets/date_digits/9.png"
+        ],
+        "minus": "assets/date_digits/minus.png"
+      }
+    }
+  },
+  "normal": {
+    "widgets": [
+      {
+        "id": "dial",
+        "type": "image",
+        "asset": "assets/dial.png",
+        "x": 0,
+        "y": 0,
+        "z": 0
+      },
+      {
+        "id": "pulse",
+        "type": "number",
+        "source": "heartRate",
+        "digitSet": "digits",
+        "digits": 3,
+        "align": "left",
+        "spacing": 0,
+        "leadingZero": false,
+        "x": 64,
+        "y": 49,
+        "z": 11,
+        "unitAsset": "assets/units/bpm.png"
+      },
+      {
+        "id": "temperature",
+        "type": "number",
+        "source": "temperatureC",
+        "digitSet": "digits",
+        "digits": 3,
+        "align": "right",
+        "spacing": 0,
+        "leadingZero": false,
+        "x": 254,
+        "y": 49,
+        "z": 12
+      },
+      {
+        "id": "temperature-unit",
+        "type": "image",
+        "asset": "assets/units/degree-c.png",
+        "x": 254,
+        "y": 49,
+        "z": 13
+      },
+      {
+        "id": "weekday",
+        "type": "image-list",
+        "source": "weekday",
+        "fallback": "floor",
+        "items": [
+          {
+            "value": 0,
+            "asset": "assets/week/0.png"
+          },
+          {
+            "value": 1,
+            "asset": "assets/week/1.png"
+          },
+          {
+            "value": 2,
+            "asset": "assets/week/2.png"
+          },
+          {
+            "value": 3,
+            "asset": "assets/week/3.png"
+          },
+          {
+            "value": 4,
+            "asset": "assets/week/4.png"
+          },
+          {
+            "value": 5,
+            "asset": "assets/week/5.png"
+          },
+          {
+            "value": 6,
+            "asset": "assets/week/6.png"
+          }
+        ],
+        "x": 111,
+        "y": 179,
+        "z": 14
+      },
+      {
+        "id": "day",
+        "type": "number",
+        "source": "day",
+        "digitSet": "date_digits",
+        "digits": 2,
+        "align": "center",
+        "spacing": 0,
+        "leadingZero": true,
+        "x": 169,
+        "y": 179,
+        "z": 15
+      },
+      {
+        "id": "month",
+        "type": "image-list",
+        "source": "month",
+        "fallback": "floor",
+        "items": [
+          {
+            "value": 1,
+            "asset": "assets/month/1.png"
+          },
+          {
+            "value": 2,
+            "asset": "assets/month/2.png"
+          },
+          {
+            "value": 3,
+            "asset": "assets/month/3.png"
+          },
+          {
+            "value": 4,
+            "asset": "assets/month/4.png"
+          },
+          {
+            "value": 5,
+            "asset": "assets/month/5.png"
+          },
+          {
+            "value": 6,
+            "asset": "assets/month/6.png"
+          },
+          {
+            "value": 7,
+            "asset": "assets/month/7.png"
+          },
+          {
+            "value": 8,
+            "asset": "assets/month/8.png"
+          },
+          {
+            "value": 9,
+            "asset": "assets/month/9.png"
+          },
+          {
+            "value": 10,
+            "asset": "assets/month/10.png"
+          },
+          {
+            "value": 11,
+            "asset": "assets/month/11.png"
+          },
+          {
+            "value": 12,
+            "asset": "assets/month/12.png"
+          }
+        ],
+        "x": 185,
+        "y": 179,
+        "z": 16
+      },
+      {
+        "id": "steps",
+        "type": "number",
+        "source": "steps",
+        "digitSet": "digits",
+        "digits": 6,
+        "align": "left",
+        "spacing": 0,
+        "leadingZero": false,
+        "x": 64,
+        "y": 414,
+        "z": 17
+      },
+      {
+        "id": "battery",
+        "type": "number",
+        "source": "battery",
+        "digitSet": "digits",
+        "digits": 3,
+        "align": "right",
+        "spacing": 0,
+        "leadingZero": false,
+        "x": 253,
+        "y": 414,
+        "z": 18
+      },
+      {
+        "id": "battery-unit",
+        "type": "image",
+        "asset": "assets/symbols/percent.png",
+        "x": 253,
+        "y": 414,
+        "z": 19
+      },
+      {
+        "id": "battery-level",
+        "type": "image-list",
+        "source": "battery",
+        "fallback": "floor",
+        "items": [
+          {
+            "value": 0,
+            "asset": "assets/battery/0.png"
+          },
+          {
+            "value": 10,
+            "asset": "assets/battery/10.png"
+          },
+          {
+            "value": 20,
+            "asset": "assets/battery/20.png"
+          },
+          {
+            "value": 30,
+            "asset": "assets/battery/30.png"
+          },
+          {
+            "value": 40,
+            "asset": "assets/battery/40.png"
+          },
+          {
+            "value": 50,
+            "asset": "assets/battery/50.png"
+          },
+          {
+            "value": 60,
+            "asset": "assets/battery/60.png"
+          },
+          {
+            "value": 70,
+            "asset": "assets/battery/70.png"
+          },
+          {
+            "value": 80,
+            "asset": "assets/battery/80.png"
+          },
+          {
+            "value": 90,
+            "asset": "assets/battery/90.png"
+          },
+          {
+            "value": 100,
+            "asset": "assets/battery/100.png"
+          }
+        ],
+        "x": 284,
+        "y": 423,
+        "z": 20
+      }
+    ]
+  },
+  "aod": {
+    "enabled": true,
+    "widgets": [
+      {
+        "id": "dial-aod",
+        "type": "image",
+        "asset": "assets/dial-aod.png",
+        "x": 0,
+        "y": 0,
+        "z": 0
+      }
+    ]
+  }
+}
